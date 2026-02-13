@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Honna Hackathon</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+/* GLOBAL */
+
+html{
+  scroll-behavior:smooth;
+}
+
+
+
+   body{
+  margin:0;
+  font-family:Segoe UI, sans-serif;
+
+  /* BACKGROUND IMAGE */
+  background-image:
+    linear-gradient(rgba(5,10,30,0.75), rgba(5,10,30,0.85)),
+    url("robot.jfif");
+  background-size: cover;
+  background-size: contain;
+
+  background-position: top;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  color:#fff;
+}
+
+
+/* NAVBAR */
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:16px 6%;
+  background:rgba(0,0,0,0.35);
+}
+nav img{height:36px;}
+nav a{
+  color:#fff;
+  text-decoration:none;
+  margin-left:24px;
+  font-size:14px;
+}
+.nav-btn{
+  background:#ffd400;
+  color:#000;
+  padding:8px 18px;
+  border-radius:6px;
+  font-weight:600;
+}
+
+/* HERO */
+.hero{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:60px 6%;
+  gap:40px;
+}
+
+.badge{
+  display:inline-block;
+  padding:6px 14px;
+  background:rgba(255,212,0,0.15);
+  color:#ffd400;
+  border-radius:20px;
+  font-size:13px;
+  margin-bottom:20px;
+}
+
+.hero-text h1{
+  font-size:64px;
+  margin:0;
+  line-height:1.1;
+}
+.hero-text h1 span{
+  color:#ffd400;
+}
+
+.hero-text h3{
+  margin:18px 0 10px;
+  font-weight:500;
+}
+
+.hero-text p{
+  opacity:0.85;
+  max-width:480px;
+  font-size:15px;
+}
+
+/* BUTTONS */
+.buttons{
+  margin-top:30px;
+}
+.primary{
+  background:#ffd400;
+  color:#000;
+  padding:14px 26px;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:600;
+  margin-right:15px;
+}
+.secondary{
+  border:1px solid #fff;
+  padding:14px 26px;
+  border-radius:30px;
+  text-decoration:none;
+  color:#fff;
+}
+
+/* IMAGE CARD */
+.image-card{
+  background:rgba(255,255,255,0.1);
+  padding:16px;
+  border-radius:22px;
+  box-shadow:0 20px 40px rgba(0,0,0,0.5);
+}
+.image-card img{
+  width:320px;
+  border-radius:16px;
+  background:#fff;
+}
+
+/* ABOUT SECTION */
+.about-section{
+  padding:80px 6%;
+  display:flex;
+  justify-content:center;
+}
+
+.about-card{
+  width:100%;
+  max-width:900px;
+  padding:40px;
+  border-radius:18px;
+  background:linear-gradient(135deg,#1e2a78,#0f1635);
+  border:1px solid #3b6cff;
+  box-shadow:0 0 30px rgba(59,108,255,0.45);
+  transition:0.4s;
+}
+
+.about-card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 0 40px rgba(59,108,255,0.65);
+}
+
+.about-card h2{
+  color:#7fb3ff;
+  margin-bottom:22px;
+  letter-spacing:1px;
+}
+
+.about-card p{
+  line-height:1.65;
+  margin-bottom:16px;
+  font-size:15.5px;
+  opacity:0.95;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .hero{
+    flex-direction:column;
+    text-align:center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<!-- NAVBAR -->
+<style>
+  .navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 7%;
+    background:linear-gradient(to right,#050b1f,#0a1435);
+  }
+
+  .nav-left{
+    display:flex;
+    align-items:center;
+  }
+
+  .logo{
+    width:170px;   /* increased logo size */
+    height:auto;
+  }
+
+  .nav-right{
+    display:flex;
+    align-items:center;
+    gap:20px;
+  }
+
+  .nav-btn{
+    text-decoration:none;
+    color:white;
+    padding:10px 20px;
+    border-radius:8px;
+    font-size:15px;
+    transition:0.3s;
+  }
+
+  .nav-btn:hover{
+    background:#ffd400;
+    color:black;
+  }
+
+  .register-btn{
+    background:#ffd400;
+    color:black;
+    font-weight:600;
+  }
+
+  .register-btn:hover{
+    background:#ffcc00;
+  }
+
+  @media(max-width:900px){
+    .nav-right{
+      gap:12px;
+    }
+    .logo{
+      width:140px;
+    }
+  }
+</style>
+
+<nav class="navbar">
+  <div class="nav-left">
+    <img src="newlogo.png" alt="Honna Logo" class="logo">
+  </div>
+
+  <div class="nav-right">
+    <a href="#about" class="nav-btn">About</a>
+    <a href="#Tracks" class="nav-btn">Tracks</a>
+    <a href="#FAQ" class="nav-btn">FAQ</a>
+    <a href="https://forms.gle/FXCFUa7Yv5gJzzPB9"
+       class="nav-btn register-btn">
+       Register Now
+    </a>
+  </div>
+</nav>
+
+
+
+
+<!-- HERO -->
+ 
+<section class="hero">
+    
+  <div class="hero-text">
+    <!--<div class="badge">✨ March 15–17, 2025</div>-->
+
+    <h1>
+      HONNA<br>
+      <span>HACKATHON</span>
+    </h1>
+
+    <h3>Igniting the Spark</h3>
+
+    <p>
+      Unleashing creativity through robotics.<br>
+      Join <strong>500+ students</strong> for innovation, building, and learning.
+    </p>
+
+   <!-- ALIGNED DATE & VENUE -->
+<style>
+  .honna-simple-info {
+      margin: 25px 0 20px;   /* no left-right padding */
+      color:#ffffff;
+      display:flex;
+      flex-direction:column; /* stack in one column */
+      gap:14px;
+  }
+
+  .honna-simple-item {
+      display:flex;
+      align-items:center;
+      gap:12px;
+  }
+
+  .honna-simple-icon {
+      font-size:18px;
+      width:22px;            /* fixed width for perfect alignment */
+      text-align:center;
+  }
+
+  .honna-simple-label {
+      font-weight:600;
+      color:#ffd400;
+      letter-spacing:1px;
+      font-size:13px;
+      min-width:55px;        /* keeps DATE & VENUE aligned */
+  }
+
+  .honna-simple-text {
+      font-size:15px;
+      color:#f1f1f1;
+  }
+
+  .honna-simple-time {
+      color:#ff9d00;
+      font-weight:600;
+      margin-left:6px;
+  }
+</style>
+
+<div class="honna-simple-info">
+
+  <div class="honna-simple-item">
+    <span class="honna-simple-icon">📅</span>
+    <span class="honna-simple-label">DATE</span>
+    <span class="honna-simple-text">
+      21st February 2026
+      <span class="honna-simple-time">• 10 AM – 5 PM</span>
+    </span>
+  </div>
+
+  <div class="honna-simple-item">
+    <span class="honna-simple-icon">📍</span>
+    <span class="honna-simple-label">VENUE</span>
+    <span class="honna-simple-text">
+      Honna Enterprises LLP, Keonics IT Park, Kalaburgi
+    </span>
+  </div>
+
+</div>
+
+
+
+    <div class="buttons">
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSdtRYFi0TbZt-2uLTQWjvWYivFRtvgtlukWOMAqvbkcHbPtrg/viewform"
+         class="primary">Register Now →</a>
+
+      <a href="https://www.honna.in/" class="secondary">Learn More</a>
+    </div>
+    
+  </div>
+  
+
+  
+
+  <!-- STATS ROW -->
+<div class="hero-stats">
+  <div class="stat">
+    <img src="data:image/svg+xml;utf8,
+    <svg xmlns='http://www.w3.org/2000/svg' width='36' height='36' fill='%23ffd400'>
+    <circle cx='18' cy='12' r='6'/><path d='M6 34c0-6 24-6 24 0z'/></svg>">
+    <span>500+ Students</span>
+  </div>
+
+  <div class="stat">
+    <img src="data:image/svg+xml;utf8,
+    <svg xmlns='http://www.w3.org/2000/svg' width='36' height='36' fill='%23ffd400'>
+    <rect x='4' y='8' width='28' height='20' rx='4'/></svg>">
+    <span>100+ Teams</span>
+  </div>
+
+  <div class="stat">
+    <img src="data:image/svg+xml;utf8,
+    <svg xmlns='http://www.w3.org/2000/svg' width='36' height='36' fill='%23ffd400'>
+    <polygon points='18,2 22,14 34,14 24,22 28,34 18,26 8,34 12,22 2,14 14,14'/></svg>">
+    <span>Exciting Prizes</span>
+  </div>
+</div>
+
+
+  <div class="image-card">
+    <img src="student-yellow-trophy.png" alt="Robot">
+    <div class="image-glow"></div>
+  </div>
+</section>
+
+
+<!-- ABOUT -->
+<section id="about" class="about-section">
+  <div class="about-card">
+    <h2>ABOUT HONNA EDUCATION</h2>
+
+    <p>
+      Honna Education is committed to making learning both engaging and deeply relevant
+      to the 21st century. By integrating STEAM principles into school curricula, we
+      provide a well-rounded academic experience that blends Science, Technology,
+      Engineering, Arts, and Mathematics with creative and analytical learning.
+    </p>
+
+    <p>
+      This approach fosters problem-solving, innovation, and emotional intelligence,
+      equipping students to navigate modern challenges with confidence.
+    </p>
+
+    <p>
+      Beyond our strong focus on technology, Honna emphasises value-based education,
+      incorporating storytelling and ethical lessons into our teaching methodology.
+      This ensures students develop technical proficiency, empathy, leadership, and
+      critical thinking—shaping well-rounded individuals prepared for future success.
+    </p>
+  </div>
+</section>
+
+<style>
+/* GLOBAL 
+
+body{
+  margin:0;
+  font-family:Segoe UI, sans-serif;
+  background:radial-gradient(circle at top,#0b1025,#05070f 70%);
+  color:#f5f7ff;
+}*/
+
+section{
+  padding:75px 6%;
+}
+
+h2{
+  text-align:center;
+  font-size:34px;
+  margin-bottom:50px;
+  color:#ffffff;
+}
+
+.subtitle{
+  text-align:center;
+  opacity:.8;
+  margin:-28px 0 50px;
+  font-size:15px;
+  color:#b9c2ff;
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:32px;
+}
+
+/* CARD */
+.card{
+  background:linear-gradient(160deg,#0f1a3a,#090f20);
+  border-radius:18px;
+  padding:30px;
+  box-shadow:
+    0 0 0 1px rgba(255,255,255,0.03),
+    0 20px 40px rgba(0,0,0,0.7);
+  transition:0.35s ease;
+}
+
+.card:hover{
+  transform:translateY(-6px);
+  box-shadow:
+    0 0 35px rgba(255,212,0,0.15),
+    0 30px 55px rgba(0,0,0,0.85);
+}
+
+/* ICON */
+.icon{
+  width:46px;
+  height:46px;
+  border-radius:12px;
+  background:linear-gradient(135deg,#ffd400,#ffb800);
+  color:#000;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:22px;
+  margin-bottom:18px;
+  box-shadow:0 0 18px rgba(255,212,0,0.6);
+}
+
+/* TEXT */
+.card h3{
+  margin:0 0 14px;
+  font-size:21px;
+  color:#ffffff;
+}
+
+.card ul{
+  padding-left:18px;
+  margin:0;
+}
+
+.card ul li{
+  font-size:14.8px;
+  line-height:1.65;
+  margin-bottom:9px;
+  color:#cfd6ff;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HACKATHON OBJECTIVES -->
+<section>
+<h2>Hackathon Objectives</h2>
+<p class="subtitle">Code • Create • Build • Innovate • Present</p>
+
+<div class="grid">
+  <div class="card">
+    <div class="icon">💡</div>
+    <h3>Innovation & Creativity</h3>
+    <ul>
+      <li>Encourage students to solve real-world problems</li>
+      <li>Promote creative robotic ideas and designs</li>
+      <li>Build smart and useful technology solutions</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="icon">🤖</div>
+    <h3>Hands-On Learning</h3>
+    <ul>
+      <li>Robot building using kits</li>
+      <li>Scratch-based and computer programming</li>
+      <li>Learning through experimentation</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="icon">🚀</div>
+    <h3>Practical Skills</h3>
+    <ul>
+      <li>Develop scalable robotic solutions</li>
+      <li>Improve problem-solving skills</li>
+      <li>Gain presentation confidence</li>
+    </ul>
+  </div>
+</div>
+</section>
+
+<!-- PARTICIPATION GUIDELINES -->
+<section>
+<h2>Participation Guidelines</h2>
+
+<div class="grid">
+  <div class="card">
+    <div class="icon">👥</div>
+    <h3>Eligibility</h3>
+    <ul>
+      <li>Open to high school students</li>
+      <li>Individual or teams (2–4 members)</li>
+      <li>Only registered students allowed</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="icon">🧠</div>
+    <h3>Technology Usage</h3>
+    <ul>
+      <li>Robotics kits and computers only</li>
+      <li>Scratch and block-based coding</li>
+      <li>Internet for learning reference only</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="icon">🎤</div>
+    <h3>Presentation</h3>
+    <ul>
+      <li>Each team must present their project</li>
+      <li>Explain working and idea clearly</li>
+      <li>Judges’ decision will be final</li>
+    </ul>
+  </div>
+</div>
+</section>
+
+<!-- RULES & REGULATIONS -->
+<section>
+<h2>Rules & Regulations</h2>
+<p class="subtitle">Be safe • Be fair • Be creative • Be on time</p>
+
+<div class="grid">
+  <div class="card">
+    <div class="icon">✅</div>
+    <h3>RULES & REGULATIONS</h3>
+    <ul>
+      <li>Only registered students are permitted to participate in the hackathon.</li>
+        <li>Participants may compete individually or as part of a team.</li>
+        <li>Projects must be developed exclusively using robotics, computers, and Python (Thonny) programming.</li>
+        <li>All submissions must be the original work of the students.</li>
+        <li>Internet usage is allowed solely for learning, research, and reference purposes.</li>
+        <li>Participants must strictly follow safety guidelines while handling robotic components and equipment.</li>
+        <li>All projects must be completed within the allotted time frame.</li>
+    </ul>
+  </div>
+
+</section>
+
+<!-- HACKATHON TRACKS -->
+
+<section class="Hackathon Tracks" id="Tracks"></section>
+<h2>Hackathon Tracks</h2>
+
+<div class="grid">
+  <div class="card">
+    <div class="icon">🧩</div>
+    <h3>Scratch Programming</h3>
+    <ul>
+      <li>Block-based logic building</li>
+      <li>Interactive programs</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="icon">🤖</div>
+    <h3>Robotics</h3>
+    <ul>
+      <li>Robot design & control</li>
+      <li>Sensor-based models</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="icon">🎮</div>
+    <h3>Game Design</h3>
+    <ul>
+      <li>Simple games & animations</li>
+      <li>Creative storytelling</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="icon">⚡</div>
+    <h3>Open Creativity</h3>
+    <ul>
+      <li>Innovative mixed ideas</li>
+      <li>Unique student concepts</li>
+    </ul>
+  </div>
+</div>
+</section>
+
+<!-- FAQ SECTION -->
+<style>
+  .faq-section{
+    padding:100px 8% 25px;   /* reduced bottom space */
+    /*background:linear-gradient(to bottom,#050b1f,#020714);*/
+    color:#fff;
+  }
+
+  .faq-section h2{
+    text-align:center;
+    font-size:34px;
+    margin: 40px 0 25px;   /* remove extra top margin */
+  }
+
+  .faq-container{
+    max-width:900px;
+    margin:auto;
+  }
+
+  .faq-item{
+    background:linear-gradient(145deg,#0b1226,#070c1c);
+    border:1px solid rgba(255,212,0,0.25);
+    border-radius:14px;
+    margin-bottom:16px;   /* slightly tighter */
+    overflow:hidden;
+  }
+
+  .faq-question{
+    padding:20px 24px;
+    font-size:17px;
+    cursor:pointer;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+  }
+
+  .faq-question span{
+    font-size:22px;
+    transition:0.3s;
+  }
+
+  .faq-answer{
+    max-height:0;
+    overflow:hidden;
+    padding:0 24px;
+    font-size:15px;
+    line-height:1.6;
+    color:#cfd6ff;
+    transition:max-height 0.4s ease;
+  }
+
+  .faq-item.active .faq-answer{
+    max-height:180px;
+    padding-bottom:18px;
+  }
+
+  .faq-item.active .faq-question span{
+    transform:rotate(180deg);
+  }
+</style>
+
+
+<section class="faq-section" id="FAQ">
+  <h2>Frequently Asked Questions</h2>
+
+  <div class="faq-container">
+
+    <div class="faq-item active">
+      <div class="faq-question">
+        Who can participate?
+        <span>⌃</span>
+      </div>
+      <div class="faq-answer">
+        The hackathon is open to all high school students. Beginners are welcome, and no prior experience is required.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">
+        Do I need a team?
+        <span>⌃</span>
+      </div>
+      <div class="faq-answer">
+        You can participate individually or form a team of 2–4 members.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">
+        What hardware is provided?
+        <span>⌃</span>
+      </div>
+      <div class="faq-answer">
+        Robotics kits, sensors, and computers will be provided during the event.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">
+        Is there an entry fee?
+        <span>⌃</span>
+      </div>
+      <div class="faq-answer">
+        Yes, the registration fee is ₹200 per team.
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<script>
+  const faqItems = document.querySelectorAll(".faq-item");
+
+  faqItems.forEach(item=>{
+    item.querySelector(".faq-question").addEventListener("click",()=>{
+      item.classList.toggle("active");
+    });
+  });
+</script>
+<!-- REGISTRATION FEES -->
+<section>
+<h2>Registration Fees</h2>
+
+<div class="grid">
+  <div class="card">
+    <div class="icon">💰</div>
+    <h3>Fee Details</h3>
+    <ul>
+      <li>₹200 per team (2–4 students)</li>
+      <li>Certificates for all participants</li>
+      <li>Mentoring & judging included</li>
+      <li>Non-refundable fee</li>
+    </ul>
+  </div>
+</div>
+</section>
+
+
+
+
+</body>
+</html>
